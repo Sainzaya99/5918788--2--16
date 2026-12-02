@@ -1,0 +1,92 @@
+Number of students: 32033
+
+Enter a name to search (just press Enter to skip): Alaynna
+[Sequential Search]
+Search Result
+ID      : 106985
+Name    : Alaynna
+Korean  : 50
+English : 30
+Math    : 72
+Total   : 152
+
+[Binary Search]
+Search Result
+ID      : 106985
+Name    : Alaynna
+Korean  : 50
+English : 30
+Math    : 72
+Total   : 152
+
+Matches: sequential 1, binary 1 -> same
+
+===== Search name: Seth =====
+[Sequential Search]
+Search Result
+ID      : 101483
+Name    : Seth
+Korean  : 98
+English : 36
+Math    : 42
+Total   : 176
+
+ID      : 104011
+Name    : Seth
+Korean  : 93
+English : 42
+Math    : 75
+Total   : 210
+
+[Binary Search]
+Search Result
+ID      : 101483
+Name    : Seth
+Korean  : 98
+English : 36
+Math    : 42
+Total   : 176
+
+ID      : 104011
+Name    : Seth
+Korean  : 93
+English : 42
+Math    : 75
+Total   : 210
+
+Matches: sequential 2, binary 2 -> same
+
+===== Search name: Nobody =====
+[Sequential Search]
+Search Result
+(not found)
+
+[Binary Search]
+Search Result
+(not found)
+
+Matches: sequential 0, binary 0 -> same
+
+Quick Sort comparisons: 569147
+
+Comparison Results
+
+K        Sequential      Quick + Binary 
+------------------------------------
+1        32033           569162         
+5        160165          569227         
+10       320330          569308         
+15       480495          569385         
+20       640660          569465         
+25       800825          569542         
+30       960990          569630         
+50       1601650         569959         
+100      3203300         570759         
+200      6406600         572384         
+500      16016500        577224         
+1000     32033000        585249         
+5000     160165000       649594         
+10000    320330000       729822         
+
+Number of result mismatches: 0
+First K where Quick + Binary beats Sequential: 18
